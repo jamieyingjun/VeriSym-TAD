@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying VeriSym-TAD manuscript when using this program."
+title: "Verifiable Neuro-Symbolic Trajectory Anomaly Detection (VeriSym-TAD)"
+authors:
+  - family-names: Ji
+    given-names: Yingjun
+type: software
+version: "2026-10-15"
+keywords:
+  - trajectory anomaly detection
+  - neuro-symbolic methods
+  - VeriSym-TAD
